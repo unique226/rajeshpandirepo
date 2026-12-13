@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="theme_title">JARVIS</string>
+    <string name="nav_console">Console</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="wake_service_channel_name">JARVIS Wake-Word Service</string>
+    <string name="wake_service_channel_desc">Shows when JARVIS is actively listening for your wake phrase in the background.</string>
+    <string name="wake_notification_title">JARVIS Standby Active</string>
+    <string name="wake_notification_text">Listening for \"%1$s\" — Tap to open or pause</string>
+    <string name="wake_notification_pause">Pause Listening</string>
+    <string name="wake_notification_open">Open JARVIS</string>
+</resources>
